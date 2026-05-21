@@ -204,6 +204,24 @@ footer span{font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing
 .reveal{opacity:0;transform:translateY(20px);transition:opacity .6s ease,transform .6s ease;}
 .reveal.visible{opacity:1;transform:translateY(0);}
 
+/* PUBLICATIONS */
+.pub-list{display:flex;flex-direction:column;gap:1px;background:var(--border);border:1px solid var(--border);}
+.pub-entry{background:var(--surface);padding:36px 40px;transition:background .2s;position:relative;overflow:hidden;}
+.pub-entry::before{content:'';position:absolute;top:0;left:0;width:3px;height:100%;background:var(--accent4);transform:scaleY(0);transform-origin:top;transition:transform .3s;}
+.pub-entry:hover::before{transform:scaleY(1);}
+.pub-entry:hover{background:var(--surface2);}
+.pub-meta{display:flex;align-items:center;gap:12px;margin-bottom:14px;}
+.pub-badge{font-family:'JetBrains Mono',monospace;font-size:9px;letter-spacing:.14em;text-transform:uppercase;padding:3px 9px;border-radius:2px;}
+.pub-badge.scopus{background:rgba(0,212,255,.08);border:1px solid rgba(0,212,255,.35);color:var(--accent);}
+.pub-badge.ugc{background:rgba(57,224,134,.08);border:1px solid rgba(57,224,134,.35);color:var(--accent3);}
+.pub-date{font-family:'JetBrains Mono',monospace;font-size:10px;color:var(--muted2);letter-spacing:.08em;}
+.pub-title{font-family:'Syne',sans-serif;font-size:19px;font-weight:700;margin-bottom:6px;line-height:1.25;}
+.pub-venue{font-family:'JetBrains Mono',monospace;font-size:11px;color:var(--accent4);letter-spacing:.08em;margin-bottom:14px;}
+.pub-abstract{font-size:13px;color:var(--muted);line-height:1.75;margin-bottom:16px;max-width:820px;}
+.pub-tags{display:flex;flex-wrap:wrap;gap:5px;margin-bottom:16px;}
+.pub-link{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--accent);text-decoration:none;border:1px solid rgba(0,212,255,.3);padding:6px 14px;display:inline-block;transition:background .2s;}
+.pub-link:hover{background:rgba(0,212,255,.08);}
+
 @media(max-width:1024px){.proj-grid{grid-template-columns:repeat(2,1fr);}.proj-card.span2{grid-column:span 1;}.skills-wrap{grid-template-columns:repeat(2,1fr);}.stats-bar{grid-template-columns:repeat(3,1fr);}}
 @media(max-width:768px){.nav-links{display:none;}.proj-grid{grid-template-columns:1fr;}.lc-wrap{grid-template-columns:1fr;}.edu-wrap{grid-template-columns:1fr;}.cert-grid{grid-template-columns:1fr;}.exp-entry{grid-template-columns:1fr;gap:16px;}.skills-wrap{grid-template-columns:1fr 1fr;}.stats-bar{grid-template-columns:repeat(2,1fr);}#cursor,#cursor-ring{display:none;}body{cursor:auto;}}
 </style>
@@ -217,6 +235,7 @@ footer span{font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing
   <div class="nav-links">
     <a href="#about">About</a>
     <a href="#projects">Projects</a>
+    <a href="#publications">Publications</a>
     <a href="#leetcode">LeetCode</a>
     <a href="#skills">Skills</a>
     <a href="#experience">Experience</a>
@@ -232,7 +251,7 @@ footer span{font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing
   <div class="hero-inner">
     <div class="hero-tag">Available · Summer 2026 · CPT Eligible · F-1 Visa</div>
     <h1>SIDDHARTHA<br><span class="line2">PATHA<span class="ac">PATI</span></span></h1>
-    <p class="hero-sub">MS Data Science @ UW–Madison · AI Engineer · Building real-world systems at the intersection of machine learning, NLP, and intelligent automation. Best Research Paper Award · ICICRCET 2025.</p>
+    <p class="hero-sub">MS Data Science @ UW–Madison · AI Engineer · 2× Published Researcher · Building real-world systems at the intersection of machine learning, NLP, and intelligent automation. Best Research Paper Award · ICICRCET 2025.</p>
     <div class="hero-badges">
       <span class="chip chip-b">Machine Learning</span>
       <span class="chip chip-o">NLP & Speech AI</span>
@@ -255,7 +274,7 @@ footer span{font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing
   <div class="stat-item"><div class="stat-n">9mo</div><div class="stat-l">Industry XP</div></div>
   <div class="stat-item"><div class="stat-n">3.67</div><div class="stat-l">GPA / 4.0</div></div>
   <div class="stat-item"><div class="stat-n">4×</div><div class="stat-l">Awards Won</div></div>
-  <div class="stat-item"><div class="stat-n">2</div><div class="stat-l">AI/DS Degrees</div></div>
+  <div class="stat-item"><div class="stat-n">2</div><div class="stat-l">Published Papers</div></div>
 </div>
 
 <!-- ABOUT -->
@@ -278,7 +297,7 @@ footer span{font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing
           At <strong>Prudent AI</strong>, I built a production-grade automated bank statement processing system — designing bounding box extraction pipelines, NLP-driven text parsing, and Power BI dashboards that surfaced mortgage risk signals for leadership. That experience taught me what it means to ship ML that actually performs in the real world, not just in notebooks.
         </p>
         <p class="about-p">
-          I've competed at the national level, <strong>winning the Smart India Hackathon 2024</strong> with a Women Safety Analytics System built on OpenCV, transformers, and CNNs for real-time person detection and gesture identification. My deepfake audio detection research — using Wav2Vec and Autoencoders on the ASVspoof dataset — earned a <strong>Best Research Paper Award at ICICRCET 2025</strong>.
+          I've competed at the national level, <strong>winning the Smart India Hackathon 2024</strong> with a Women Safety Analytics System built on OpenCV, transformers, and CNNs for real-time person detection and gesture identification. My deepfake audio detection research earned a <strong>Best Research Paper Award at ICICRCET 2025</strong> and was subsequently published in a <strong>Scopus-indexed journal</strong> (H1nweiss Aret, Apr 2026). My speech-to-sign language system, SignSpeak, was also published in <strong>IJCRT Vol. 13, Issue 9</strong> (UGC Certified, Sep 2025).
         </p>
         <p class="about-p">
           Now pursuing an <strong>MS in Data Science at UW–Madison</strong>, I'm deepening expertise in foundation models, statistical inference, and large-scale systems. I bring a rare blend of hands-on engineering, research rigor, and business-facing communication — and I'm actively seeking roles in <strong>ML engineering, applied AI, or data science</strong> where I can contribute from day one.
@@ -336,6 +355,7 @@ footer span{font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing
 
     <a class="proj-card span2 featured" href="https://speech-to-sign-language.vercel.app/home" target="_blank" data-cat="nlp cv">
       <div class="proj-award">🏆 Best Research Paper · ICICRCET 2025 · International Conference</div>
+      <div class="proj-award" style="background:linear-gradient(135deg,rgba(57,224,134,.12),rgba(57,224,134,.04));border:1px solid rgba(57,224,134,.35);color:var(--accent3);">📄 Published · IJCRT Vol. 13 Issue 9 · UGC Certified Journal</div>
       <div class="proj-header"><span class="proj-cat">NLP · Computer Vision · Accessibility</span><span class="proj-idx">001</span></div>
       <span class="live-badge"><span class="live-dot"></span> Live Demo Available</span>
       <div class="proj-title">Speech to Sign Language Conversion</div>
@@ -368,8 +388,9 @@ footer span{font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing
       <div class="proj-footer"><span class="proj-lang"><span class="lang-dot" style="background:#3572A5"></span>Python</span><span class="proj-link">GitHub ↗</span></div>
     </a>
 
-    <a class="proj-card" href="https://github.com/CoderS1d" target="_blank" data-cat="nlp dl">
+    <a class="proj-card" href="https://thegrenze.com/index.php?display=page&view=journalabstract&absid=6138&id=8" target="_blank" data-cat="nlp dl">
       <div class="proj-header"><span class="proj-cat">Audio AI · Deep Learning</span><span class="proj-idx">005</span></div>
+      <div class="proj-award" style="background:linear-gradient(135deg,rgba(0,212,255,.12),rgba(0,212,255,.04));border:1px solid rgba(0,212,255,.35);color:var(--accent);">📄 Published · H1nweiss Aret · Scopus Indexed · Apr 2026</div>
       <div class="proj-title">Deepfake Audio Detection</div>
       <div class="proj-desc">Wav2Vec embeddings + noise reduction + spectrogram generation + autoencoder anomaly detection to distinguish authentic vs. synthesized audio. Flask REST API for inference deployment.</div>
       <div class="proj-tags"><span class="proj-tag">Wav2Vec</span><span class="proj-tag">Autoencoders</span><span class="proj-tag">Librosa</span><span class="proj-tag">PyTorch</span><span class="proj-tag">Flask</span></div>
@@ -435,10 +456,50 @@ footer span{font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing
   </div>
 </section>
 
+<!-- PUBLICATIONS -->
+<section class="section" id="publications">
+  <div class="section-label reveal">
+    <span class="section-num">// 02</span>
+    <h2 class="section-title">Publications</h2>
+    <div class="section-line"></div>
+  </div>
+  <div class="pub-list reveal">
+
+    <div class="pub-entry">
+      <div class="pub-meta">
+        <span class="pub-badge scopus">Scopus Indexed</span>
+        <span class="pub-date">Apr 2026</span>
+      </div>
+      <div class="pub-title">Deepfake Audio Detection using Auto Encoders &amp; Wav2Vec Models</div>
+      <div class="pub-venue">// H1nweiss Aret Journal</div>
+      <div class="pub-abstract">Deep learning pipeline combining autoencoder-based anomaly detection with Wav2Vec 2.0 embeddings to distinguish authentic from AI-generated speech. Evaluates reconstruction error distributions and spectral features for reliable synthetic audio identification.</div>
+      <div class="pub-tags">
+        <span class="proj-tag">Wav2Vec 2.0</span><span class="proj-tag">Autoencoders</span><span class="proj-tag">Audio AI</span><span class="proj-tag">Anomaly Detection</span><span class="proj-tag">PyTorch</span>
+      </div>
+      <a class="pub-link" href="https://thegrenze.com/index.php?display=page&view=journalabstract&absid=6138&id=8" target="_blank">View Publication ↗</a>
+    </div>
+
+    <div class="pub-entry">
+      <div class="pub-meta">
+        <span class="pub-badge ugc">UGC Certified</span>
+        <span class="pub-date">Sep 2025</span>
+      </div>
+      <div class="pub-title">SignSpeak: Speech to Sign Language Conversion</div>
+      <div class="pub-venue">// IJCRT Journal — Vol. 13, Issue 9</div>
+      <div class="pub-abstract">AI-powered system converting spoken English to Indian Sign Language using Wav2Vec 2.0 ASR, NLP pipelines optimized for sign grammar, and a real-time 3D animated avatar built with MediaPipe Holistic and Blender for inclusive communication with the Deaf community.</div>
+      <div class="pub-tags">
+        <span class="proj-tag">Wav2Vec 2.0</span><span class="proj-tag">NLP</span><span class="proj-tag">MediaPipe Holistic</span><span class="proj-tag">Blender 3D</span><span class="proj-tag">Sign Language</span>
+      </div>
+      <a class="pub-link" href="https://www.ijcrt.org/papers/IJCRTBG02018.pdf" target="_blank">View Publication ↗</a>
+    </div>
+
+  </div>
+</section>
+
 <!-- LEETCODE -->
 <section class="section" id="leetcode">
   <div class="section-label reveal">
-    <span class="section-num">// 02</span>
+    <span class="section-num">// 03</span>
     <h2 class="section-title">LeetCode</h2>
     <div class="section-line"></div>
   </div>
@@ -479,7 +540,7 @@ footer span{font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing
 <!-- SKILLS -->
 <section class="section" id="skills">
   <div class="section-label reveal">
-    <span class="section-num">// 03</span>
+    <span class="section-num">// 04</span>
     <h2 class="section-title">Tech Stack</h2>
     <div class="section-line"></div>
   </div>
@@ -528,7 +589,7 @@ footer span{font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing
 <!-- EXPERIENCE -->
 <section class="section" id="experience">
   <div class="section-label reveal">
-    <span class="section-num">// 04</span>
+    <span class="section-num">// 05</span>
     <h2 class="section-title">Experience</h2>
     <div class="section-line"></div>
   </div>
@@ -578,7 +639,7 @@ footer span{font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing
 <!-- EDUCATION -->
 <section class="section" id="education">
   <div class="section-label reveal">
-    <span class="section-num">// 05</span>
+    <span class="section-num">// 06</span>
     <h2 class="section-title">Education</h2>
     <div class="section-line"></div>
   </div>
@@ -603,7 +664,7 @@ footer span{font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing
 <!-- CERTIFICATIONS -->
 <section class="section">
   <div class="section-label reveal">
-    <span class="section-num">// 06</span>
+    <span class="section-num">// 07</span>
     <h2 class="section-title">Certifications</h2>
     <div class="section-line"></div>
   </div>
@@ -618,7 +679,7 @@ footer span{font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing
 <!-- CONTACT -->
 <section class="contact-section" id="contact">
   <div class="section-label reveal">
-    <span class="section-num">// 07</span>
+    <span class="section-num">// 08</span>
     <h2 class="section-title">Let's Connect</h2>
     <div class="section-line" style="background:linear-gradient(to right,var(--border2),transparent)"></div>
   </div>
